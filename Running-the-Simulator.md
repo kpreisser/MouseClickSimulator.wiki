@@ -4,7 +4,7 @@ If you just want to download and run the TTR Mouse Click Simulator, please follo
 
 Because the TTR Mouse Click Simulator is currently distributed only in source code form but not in binary form (.EXE), you need to **build** the simulator before you can run it. This is however not as hard as it sounds:
 
-1. You will need to install some build tools for .NET 4.6. If you have already done this before on your computer, please skip to step 2.
+1. You will need to install some build tools for .NET 4.6. If you have already done this before on your computer (or you have Visual Studio 2015 installed), please skip to step 2.
 
     1. If you're running an Windows version **older than Windows 10**, download and run the <a href="https://go.microsoft.com/fwlink/?LinkId=528259" target="_blank">.NET Framework 4.6</a> installer. On Windows 10 and higher, the .NET Framework 4.6 is already included.
     1. Download and run the <a href="https://www.microsoft.com/en-us/download/details.aspx?id=48159" target="_blank">Microsoft Build Tools 2015</a> installer.
