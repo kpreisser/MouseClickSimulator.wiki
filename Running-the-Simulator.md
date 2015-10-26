@@ -1,4 +1,4 @@
-# How to build the TTR Mouse Click Simulator
+# How to build and run the TTR Mouse Click Simulator
 
 If you just want to download and run the TTR Mouse Click Simulator, please follow this steps.
 
