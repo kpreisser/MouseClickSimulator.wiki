@@ -17,7 +17,7 @@ Because the TTR Mouse Click Simulator is currently distributed only in source co
     ![extracted-zip](https://cloud.githubusercontent.com/assets/15179430/10739974/e3c13c96-7c1f-11e5-9a63-45552159bf91.png)
 
 1. A console window should pop up displaying the build status. Please wait until it shows "Build succeeded":
-    ![build-success](https://cloud.githubusercontent.com/assets/15179430/10741458/3259525a-7c28-11e5-9b3e-f9c2f79884f6.png)
+    ![build-success](https://cloud.githubusercontent.com/assets/15179430/10741735/8a667148-7c29-11e5-93dd-4b43c37263c7.png)
 
-1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Debug". It should now contain the TTR Mouse Click Simulator executable read to run:
-    ![build-result](https://cloud.githubusercontent.com/assets/15179430/10741525/85158dec-7c28-11e5-927b-85df4ea23823.png)
+1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Release". It should now contain the TTR Mouse Click Simulator executable read to run:
+    ![build-result](https://cloud.githubusercontent.com/assets/15179430/10741736/8a86cc4a-7c29-11e5-9484-deda0f22ab0a.png)
