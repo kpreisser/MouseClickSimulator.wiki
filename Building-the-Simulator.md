@@ -1,14 +1,23 @@
 # How to build the TTR Mouse Click Simulator
 
-If you just want to use the TTR Mouse Click Simulator, please follow this steps.
+If you just want to download and run the TTR Mouse Click Simulator, please follow this steps.
 
-Because the TTR Mouse Click Simulator is only distributed in source code form but not in binary form (.EXE), you need to **build** the simulator after you downloaded it. This is however not as hard as it sounds.
+Because the TTR Mouse Click Simulator is currently distributed only in source code form but not in binary form (.EXE), you need to **build** the simulator before you can run it. This is however not as hard as it sounds:
 
-1. You will need to install the .Net 4.6 SDK. If you have already done this before, please skip to step 2.
+1. You will need to install some build tools for .NET 4.6. If you have already done this before on your computer, please skip to step 2.
 
-    1. Download the Windows 10 SDK Setup from [here](https://go.microsoft.com/fwlink/p/?LinkId=619296) and run it.
-    1. In the first dialog where it says "Specify Location", click **Next**.
-    1. In the second dialog where it says "Windows Kits Privacy", select **No** and click **Next**.
-    1. When the **License Agreement** is shown, click **Accept**.
-    1. Important: In the dialog **Select the features you want to install**, select ".NET Framework 4.6 Software Development Kit" **only** and click **Install**:
-    ![win10sdkdialog](https://cloud.githubusercontent.com/assets/15179430/10739566/724f73e0-7c1d-11e5-84f5-68631c707592.png)
+    1. If you're running an **older Windows version** than Windows 10, download and run the [.NET Framework 4.6](http://go.microsoft.com/fwlink/?LinkId=528259) installer. On Windows 10 and higher the framework is already included.
+    1. Download and run the [the Microsoft Build Tools 2015](http://www.microsoft.com/en-us/download/details.aspx?id=48159) installer.
+    1. Download and run the [.NET Framework 4.6 Targeting Pack](http://go.microsoft.com/fwlink/?LinkId=528261) installer. When the download page prompts you which file to download, select **NDP46-TargetingPack-KB3045566.exe**.
+
+
+1. Open the [TTR Mouse Click Simulator home page](https://github.com/TTExtensions/MouseClickSimulator) and click on the **Download ZIP** button to download a ZIP file, and extract it.
+
+1. Open the extracted folder and double-click on the **BUILD** script file:
+    ![extracted-zip](https://cloud.githubusercontent.com/assets/15179430/10739974/e3c13c96-7c1f-11e5-9a63-45552159bf91.png)
+
+1. A console window should pop up displaying the build status. Please wait until it shows "Build succeeded":
+    ![build-success](https://cloud.githubusercontent.com/assets/15179430/10741458/3259525a-7c28-11e5-9b3e-f9c2f79884f6.png)
+
+1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Debug". It should now contain the TTR Mouse Click Simulator executable read to run:
+    ![build-result](https://cloud.githubusercontent.com/assets/15179430/10741525/85158dec-7c28-11e5-927b-85df4ea23823.png)
