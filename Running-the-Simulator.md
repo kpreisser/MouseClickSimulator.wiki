@@ -1,6 +1,6 @@
 # How to build and run the TTR Mouse Click Simulator
 
-If you just want to download and run the TTR Mouse Click Simulator, please follow this steps.
+If you just want to download and run the TTR Mouse Click Simulator, please follow these steps.
 
 Because the TTR Mouse Click Simulator is currently distributed only in source code form but not in binary form (.EXE), you need to **build** the simulator before you can run it. This is however not as hard as it sounds:
 
@@ -17,7 +17,9 @@ Because the TTR Mouse Click Simulator is currently distributed only in source co
     ![extracted-zip](https://cloud.githubusercontent.com/assets/15179430/10739974/e3c13c96-7c1f-11e5-9a63-45552159bf91.png)
 
 1. A console window should pop up displaying the build status. Please wait until it shows "Build succeeded":
-    ![build-success](https://cloud.githubusercontent.com/assets/15179430/10741735/8a667148-7c29-11e5-93dd-4b43c37263c7.png)
+    ![build-successful](https://cloud.githubusercontent.com/assets/15179430/10770068/aaafb4f8-7ce9-11e5-8164-2ecdcec47aa8.png)
 
 1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Release". It should now contain the TTR Mouse Click Simulator executable read to run:
-    ![build-result](https://cloud.githubusercontent.com/assets/15179430/10741736/8a86cc4a-7c29-11e5-9484-deda0f22ab0a.png)
+    ![build-result](https://cloud.githubusercontent.com/assets/15179430/10770143/04f7b302-7cea-11e5-9b13-1ba7fa078ada.png)
+
+That's it! You can not start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator executable file. You can find sample projects and a project for the automatic fishing function for Punchline Place in the **SampleProjects** folder.
