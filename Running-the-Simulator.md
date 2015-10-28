@@ -22,4 +22,4 @@ Because the TTR Mouse Click Simulator is currently distributed only in source co
 1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Release". It should now contain the TTR Mouse Click Simulator executable read to run:
     ![build-result](https://cloud.githubusercontent.com/assets/15179430/10770143/04f7b302-7cea-11e5-9b13-1ba7fa078ada.png)
 
-That's it! You can not start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator executable file. You can find sample projects and a project for the automatic fishing function for Punchline Place in the **SampleProjects** folder.
+That's it! You can now start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator.exe file. You can find sample projects and a project for the automatic fishing function for Punchline Place in the **SampleProjects** folder.
