@@ -14,7 +14,7 @@ Because the TTR Mouse Click Simulator is currently distributed only in source co
 1. Download the [TTR Mouse Click Simulator as ZIP file](https://github.com/TTExtensions/MouseClickSimulator/archive/master.zip) and extract it.<br>
 **Note:** If you don't have a custom Zip program installed, don't simply double-click on the downloaded .zip file (because if you would run the BUILD script from there, it wouldn't find the project file).<br>
 Instead, right-click on it and select "Extract all..." to extract all the contents to a new folder:<br>
-![extract-zipfile](https://cloud.githubusercontent.com/assets/15179430/11919308/1b73cb54-a74f-11e5-9be6-bc34e59f4e66.png)
+![extract-zipfile](https://cloud.githubusercontent.com/assets/15179430/11919376/4c94b7b4-a751-11e5-92ee-5c9777998850.png)
 
 1. Open the extracted folder and double-click on the **BUILD** script file:
     ![extracted-zip](https://cloud.githubusercontent.com/assets/15179430/10739974/e3c13c96-7c1f-11e5-9a63-45552159bf91.png)
