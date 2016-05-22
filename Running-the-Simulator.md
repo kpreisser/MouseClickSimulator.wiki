@@ -22,7 +22,7 @@ Instead, right-click on it and select "Extract all..." to extract all the conten
 1. A console window should pop up displaying the build status. Please wait until it shows "Build successful":
     ![build-successful](https://cloud.githubusercontent.com/assets/15179430/11324392/d2e81342-9130-11e5-9d48-9bb873cb342f.png)
 
-1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Release". It should now contain the TTR Mouse Click Simulator executable read to run:
+1. Now open the folder "TTMouseclickSimulator". There, you will find a folder "bin" with another folder "Release". It should now contain the TTR Mouse Click Simulator application read to run:
     ![build-result](https://cloud.githubusercontent.com/assets/15179430/10770143/04f7b302-7cea-11e5-9b13-1ba7fa078ada.png)
 
-That's it! You can now start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator.exe file. You can find sample projects and a project for the automatic fishing function for Punchline Place in the **SampleProjects** folder.
+That's it! You can now start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator application file. You can find a sample project and projects for the automatic fishing function (and gardening) in the **SampleProjects** folder.
