@@ -26,3 +26,5 @@ Instead, right-click on it and select "Extract all..." to extract all the conten
     ![build-result](https://cloud.githubusercontent.com/assets/15179430/10770143/04f7b302-7cea-11e5-9b13-1ba7fa078ada.png)
 
 That's it! You can now start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator application file. You can find a sample project and projects for the automatic fishing function (and gardening) in the **SampleProjects** folder.
+
+**Please note:** The **Display Mode** must be set to **Windowed** in the Toontown Options (under "Video") for the simulator to work correctly.
