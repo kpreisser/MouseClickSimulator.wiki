@@ -14,14 +14,14 @@ Instead, right-click on it and select "Extract all..." to extract all the conten
 ![extract-zip](https://user-images.githubusercontent.com/13289184/148646632-7930ca0f-4535-45f1-8518-ba6c587b91db.png)
 
 1. Open the extracted folder and double-click on the **BUILD** script file:
-   ![extracted-zip](https://user-images.githubusercontent.com/13289184/148646766-3ceb4356-816b-45c8-ae28-2af921c2e33d.png)
+   ![extracted-zip](https://user-images.githubusercontent.com/13289184/148647251-8c5eee5c-ac1b-4c61-b8c6-009267028f20.png)
 
 1. A console window should pop up displaying the build status. Please wait until it shows "Build successful":
    ![build-successful](https://user-images.githubusercontent.com/13289184/148646822-e62f9b62-0b33-42af-8bc3-5ec7f85655f7.png)
 
 1. Now go into the folders `TTMouseclickSimulator` -> `bin` -> `Release` -> `net6.0-windows` -> `publish`.
    That one should now contain the TTR Mouse Click Simulator application read to run:
-   ![application-ready](https://user-images.githubusercontent.com/13289184/148646896-41b54de9-4174-41fe-860e-0b10581bfac1.png)
+   ![application-ready](https://user-images.githubusercontent.com/13289184/148647284-a064e908-eeac-4909-a37b-adc94645899a.png)
 
 That's it! You can now start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator application file. You can find a sample project and projects for the automatic fishing function (and gardening) in the **SampleProjects** folder.
 
