@@ -13,8 +13,10 @@ Because the TTR Mouse Click Simulator is currently distributed only in source co
 Instead, right-click on it and select "Extract all..." to extract all the contents to a new folder:<br>
 ![extract-zip](https://user-images.githubusercontent.com/13289184/148647326-f4f9aa2a-8676-4506-a775-3e061b624eaa.png)
 
-1. Open the extracted folder and double-click on the **BUILD** script file (if a **Windows Defender SmartScreen** dialog pops up, click on "More info", and then on "Run anyway" - This is because the `.cmd` file is marked as "downloaded from the internet"):
+1. Open the extracted folder and double-click on the **BUILD** script file:
    ![extracted-zip](https://user-images.githubusercontent.com/13289184/148647251-8c5eee5c-ac1b-4c61-b8c6-009267028f20.png)
+
+    (If a **Windows Defender SmartScreen** dialog pops up, click on "More info", and then on "Run anyway" - This is because the `.cmd` file is marked as "downloaded from the internet".)
 
 1. A console window should pop up displaying the build status. Please wait until it shows "Build successful":
    ![build-successful](https://user-images.githubusercontent.com/13289184/148646822-e62f9b62-0b33-42af-8bc3-5ec7f85655f7.png)
