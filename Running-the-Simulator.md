@@ -2,7 +2,7 @@
 
 If you just want to download and run the TTR Mouse Click Simulator, please follow these steps.
 
-Because the TTR Mouse Click Simulator is currently distributed only in source code form but not in binary form (.EXE), you will need to **build** the simulator before you can run it. Don't worry, this can be done with a few simple steps:
+Because the TTR Mouse Click Simulator is currently distributed only in source code form but not in binary form (.EXE), you will need to **build** the simulator before you can run it. Don't worry, this can be done in a few simple steps:
 
 0. If you haven't already done this before on your computer (and you don't have Visual Studio 2022 or higher installed), download and install the current **[Microsoft .NET SDK](https://dotnet.microsoft.com/en-us/download) for Windows** (on the page, click on the **Download .NET SDK** link).
 
