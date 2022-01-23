@@ -25,4 +25,4 @@ Instead, right-click on it and select "Extract all..." to extract all the conten
 
 That's it! You can now start the Mouse Click Simulator by double-clicking on the TTMouseclickSimulator application file. You can find a sample project and projects for the automatic fishing function (and gardening) in the **SampleProjects** folder.
 
-**Please note:** The **Display Mode** must be set to **Windowed** in the Toontown Options (under "Video") for the simulator to work correctly. Also, for **Corporate Clash**, the aspect ratio should be set to **Adaptive** (this is already the default).
+**Please note:** The **Display Mode** must be set to **Windowed** in the Toontown Options (under "Video") for the simulator to work correctly. Also, for **Corporate Clash**, the aspect ratio must be set to **Adaptive** (this is already the default).
