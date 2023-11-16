@@ -6,7 +6,7 @@ Because the TT Mouse Click Simulator is currently distributed only in source cod
 
 0. If you haven't already done this before on your computer (and you don't have Visual Studio 2022 or higher installed), download and install the current **[Microsoft .NET SDK](https://dotnet.microsoft.com/download) for Windows** (8.0 or higher).
 
-1. Download the [TT Mouse Click Simulator as ZIP file](/kpreisser/MouseClickSimulator/archive/refs/heads/master.zip) and extract it.<br>
+1. Download the [TT Mouse Click Simulator as ZIP file](/kpreisser/MouseClickSimulator/archive/refs/heads/main.zip) and extract it.<br>
 **Note:** If you don't have a custom Zip program installed, don't simply double-click on the downloaded .zip file (because if you would run the BUILD script from there, it wouldn't find the project file).<br>
 Instead, right-click on it and select "Extract all..." to extract all the contents to a new folder:<br>
 ![extract-zip](https://user-images.githubusercontent.com/13289184/148647326-f4f9aa2a-8676-4506-a775-3e061b624eaa.png)
