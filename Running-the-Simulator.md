@@ -19,7 +19,7 @@ Instead, right-click on it and select "Extract all..." to extract all the conten
 1. A console window should pop up displaying the build status. Please wait until it shows "Build successful":
    ![build-successful](https://user-images.githubusercontent.com/13289184/148646822-e62f9b62-0b33-42af-8bc3-5ec7f85655f7.png)
 
-1. Now go into the folders `TTMouseclickSimulator` -> `bin` -> `Release` -> `net6.0-windows` -> `publish`.
+1. Now go into the folders `TTMouseclickSimulator` -> `bin` -> `Release` -> `net8.0-windows` -> `publish`.
    That one should now contain the TT Mouse Click Simulator application ready to run:
    ![application-ready](https://user-images.githubusercontent.com/13289184/148647284-a064e908-eeac-4909-a37b-adc94645899a.png)
 
